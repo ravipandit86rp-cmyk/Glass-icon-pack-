@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <iconback img="iconback" />
+    <iconmask img="iconmask" />
+    <iconupon img="iconupon" />
+    <scale factor="0.65" />
+</resources>
