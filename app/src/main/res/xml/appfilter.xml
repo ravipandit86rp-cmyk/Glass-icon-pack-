@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <iconback img="iconback" />
-    <iconmask img="iconmask" />
-    <iconupon img="iconupon" />
-    <scale factor="0.65" />
+    <scale factor="0.75" />
+
+    <item
+        component="ComponentInfo{com.android.settings/com.android.settings.Settings}"
+        drawable="ic_glass_sample" />
 </resources>
