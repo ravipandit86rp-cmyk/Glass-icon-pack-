@@ -1,8 +1,12 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <scale factor="0.75" />
-
     <item
-        component="ComponentInfo{com.android.settings/com.android.settings.Settings}"
+        component="ComponentInfo{com.android.chrome/com.google.android.apps.chrome.Main}"
         drawable="ic_glass_sample" />
-</resources>
+    <item
+        component="ComponentInfo{com.android.gm/.ConversationListActivityGmail}"
+        drawable="ic_glass_sample" />
+    <item
+        component="ComponentInfo{com.android.vending/com.android.vending.AssetBrowserActivity}"
+        drawable="ic_glass_sample" />
+    <item
+        component="ComponentInfo{com.android.calculator2/com.android.calculator2.Calculator}"
+        drawable="ic_glass_sample" />
